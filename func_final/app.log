@@ -1,0 +1,11 @@
+{"handler": "attempt_handler", "params": {"name": "Alex", "task": "BracketCheck"}, "response": [200, "Good try, Alex! Your attempt on task 'BracketCheck' is accepted!"]}
+{"handler": "attempt_handler", "params": {"name": "Kirill", "task": "TwoSum"}, "response": [200, "Good try, Kirill! Your attempt on task 'TwoSum' is accepted!"]}
+{"handler": "attempt_handler", "params": {"name": "Nikita", "task": "CountWords"}, "response": [200, "Good try, Nikita! Your attempt on task 'CountWords' is accepted!"]}
+{"handler": "attempt_handler", "params": {"name": "Ivan", "task": "TwoSum"}, "response": [200, "Good try, Ivan! Your attempt on task 'TwoSum' is accepted!"]}
+{"handler": "attempt_handler", "params": {"name": "Anna", "task": "CountWords"}, "response": [200, "Good try, Anna! Your attempt on task 'CountWords' is accepted!"]}
+{"handler": "attempt_handler", "params": {"name": "Kirill", "task": "FlattenList"}, "response": [200, "Good try, Kirill! Your attempt on task 'FlattenList' is accepted!"]}
+{"handler": "attempt_handler", "params": {"name": "Anna", "task": "CountWords"}, "response": [200, "Good try, Anna! Your attempt on task 'CountWords' is accepted!"]}
+{"handler": "attempt_handler", "params": {"name": "Alex", "task": "CountWords"}, "response": [200, "Good try, Alex! Your attempt on task 'CountWords' is accepted!"]}
+{"handler": "attempt_handler", "params": {"name": "Nikita", "task": "TwoSum"}, "response": [200, "Good try, Nikita! Your attempt on task 'TwoSum' is accepted!"]}
+{"handler": "attempt_handler", "params": {"name": "Dima", "task": "CountWords"}, "response": [200, "Good try, Dima! Your attempt on task 'CountWords' is accepted!"]}
+{"handler": "attempt_handler", "params": {"name": "Maria", "task": "BracketCheck"}, "response": [200, "Good try, Maria! Your attempt on task 'BracketCheck' is accepted!"]}

@@ -1,0 +1,159 @@
+{
+    "user": {
+        "user_id": 2,
+        "full_name": "Кузнецова Мария",
+        "class_id": 2
+    },
+    "progress": {
+        "tests_completed": 1,
+        "tests_total": 1,
+        "accuracy_average_percent": 37.0
+    },
+    "tests": [
+        {
+            "test.id": 8,
+            "title": "ЕГЭ тест 1 вариант 1 2024",
+            "tasks": [
+                {
+                    "order_number": 1,
+                    "task_id": 1,
+                    "is_correct": "FALSE"
+                },
+                {
+                    "order_number": 2,
+                    "task_id": 2,
+                    "is_correct": "FALSE"
+                },
+                {
+                    "order_number": 3,
+                    "task_id": 3,
+                    "is_correct": "FALSE"
+                },
+                {
+                    "order_number": 4,
+                    "task_id": 4,
+                    "is_correct": "FALSE"
+                },
+                {
+                    "order_number": 5,
+                    "task_id": 5,
+                    "is_correct": "FALSE"
+                },
+                {
+                    "order_number": 6,
+                    "task_id": 6,
+                    "is_correct": "TRUE"
+                },
+                {
+                    "order_number": 7,
+                    "task_id": 7,
+                    "is_correct": "FALSE"
+                },
+                {
+                    "order_number": 8,
+                    "task_id": 8,
+                    "is_correct": "FALSE"
+                },
+                {
+                    "order_number": 9,
+                    "task_id": 9,
+                    "is_correct": "FALSE"
+                },
+                {
+                    "order_number": 10,
+                    "task_id": 10,
+                    "is_correct": "TRUE"
+                },
+                {
+                    "order_number": 11,
+                    "task_id": 11,
+                    "is_correct": "FALSE"
+                },
+                {
+                    "order_number": 12,
+                    "task_id": 12,
+                    "is_correct": "FALSE"
+                },
+                {
+                    "order_number": 13,
+                    "task_id": 13,
+                    "is_correct": "TRUE"
+                },
+                {
+                    "order_number": 14,
+                    "task_id": 14,
+                    "is_correct": "FALSE"
+                },
+                {
+                    "order_number": 15,
+                    "task_id": 15,
+                    "is_correct": "FALSE"
+                },
+                {
+                    "order_number": 16,
+                    "task_id": 16,
+                    "is_correct": "FALSE"
+                },
+                {
+                    "order_number": 17,
+                    "task_id": 17,
+                    "is_correct": "TRUE"
+                },
+                {
+                    "order_number": 18,
+                    "task_id": 18,
+                    "is_correct": "FALSE"
+                },
+                {
+                    "order_number": 19,
+                    "task_id": 19,
+                    "is_correct": "TRUE"
+                },
+                {
+                    "order_number": 20,
+                    "task_id": 20,
+                    "is_correct": "TRUE"
+                },
+                {
+                    "order_number": 21,
+                    "task_id": 21,
+                    "is_correct": "FALSE"
+                },
+                {
+                    "order_number": 22,
+                    "task_id": 22,
+                    "is_correct": "TRUE"
+                },
+                {
+                    "order_number": 23,
+                    "task_id": 23,
+                    "is_correct": "TRUE"
+                },
+                {
+                    "order_number": 24,
+                    "task_id": 24,
+                    "is_correct": "FALSE"
+                },
+                {
+                    "order_number": 25,
+                    "task_id": 25,
+                    "is_correct": "TRUE"
+                },
+                {
+                    "order_number": 26,
+                    "task_id": 26,
+                    "is_correct": "FALSE"
+                },
+                {
+                    "order_number": 27,
+                    "task_id": 27,
+                    "is_correct": "TRUE"
+                }
+            ],
+            "progress_percent": 100.0,
+            "correct_percent": 37.0,
+            "time": "03:46:17",
+            "date_assigned": "05.03.24"
+        }
+    ]
+}
